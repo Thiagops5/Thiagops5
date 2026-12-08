@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:22c55e&text=Thiago%20Pacheco&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%C2%B7%20Node.js%20%C2%B7%20React%20%C2%B7%20Next.js&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Thiago Pacheco"/>
 
@@ -8,6 +8,7 @@
 
 <br/><br/>
 
+[![Portfólio & PDI](https://img.shields.io/badge/Portf%C3%B3lio%20%26%20PDI-15803D?style=for-the-badge&logo=vercel&logoColor=white)](https://thiagopacheco.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-pacheco-tech)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagopacheco303@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thiagopacheco92)
@@ -26,6 +27,7 @@ Sou **desenvolvedor full-stack** e estudante de **Análise e Desenvolvimento de 
 - 🧩 **Projetos completos e documentados**: API + front-end integrados, com instruções para rodar e decisões de segurança explicadas
 - 🚢 Já entreguei **software em produção para um cliente real** (projeto de extensão da UNIPAR)
 - 🌱 Meu TCC, o **Agro Nezer**, é um sistema com regras de negócio e financeiras reais: um bom exemplo de como transformo um problema complexo em software
+- 🌐 **Portfólio & PDI:** [thiagopacheco.vercel.app](https://thiagopacheco.vercel.app/) — projetos, currículo, roadmap técnico e plano de carreira
 - 📫 Vamos conversar? Meus contatos estão logo acima
 ---
 
